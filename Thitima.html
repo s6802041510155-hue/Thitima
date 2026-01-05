@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Thitima Website</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <style>
+        body { font-family: 'Quicksand', sans-serif; scroll-behavior: smooth; }
+        .swiper-pagination-bullet-active { background: #f472b6 !important; }
+        .swiper { padding-bottom: 30px !important; } 
+        body { 
+            
+            font-family: 'Quicksand', sans-serif; 
+            scroll-behavior: smooth;
+        }
+        .hero-bg {
+            background: linear-gradient(135deg, rgba(255, 98, 211, 0.83), rgba(94, 191, 255, 0.858)), 
+                        url('https://images.unsplash.com/photo-1519750783846-d336306773a4?auto=format&fit=crop&q=80&w=2000');
+            background-size: cover;
+            background-position: center;
+        }
+        .pastel-gradient {
+            background: linear-gradient(to right, #ff7cc6, #89bbfd);
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+            transition: all 0.3s ease;
+        }
+        .bg-blue-pastel {
+    background: linear-gradient(135deg, #94d0f8 0%, #f0f9ff 100%);
+    background-attachment: fixed; 
+}
+
+        
+    </style>
+</head>
+<body class="bg-blue-pastel text-gray-700">
+
+    <nav class="sticky top-0 bg-white/80 backdrop-blur-md shadow-sm z-50">
+        <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+            <span class="text-2xl font-bold text-[#f472b6]">My Story</span>
+            <div class="hidden md:flex space-x-8 font-medium">
+                <a href="#about" class="hover:text-[#f472b6] transition">About me</a>
+                <a href="#education" class="hover:text-[#f472b6] transition">Education</a>
+                <a href="#interests" class="hover:text-[#f472b6] transition">Interests</a>
+                <a href="#contact" class="hover:text-[#f472b6] transition font-bold">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-bg h-screen flex flex-col items-center justify-center text-center px-4">
+        <h1 class="text-5xl md:text-7xl font-bold text-[#ffffff] mb-4 drop-shadow-sm">Hello, I'm [Thitima Kerdmoung]</h1>
+        <p class="text-xl md:text-2xl mb-8 text-black-600 italic">Welcome to my sweet little corner of the web</p>
+        <a href="#about" class="bg-white text-[#f472b6] font-bold py-3 px-10 rounded-full shadow-lg hover:shadow-xl transition duration-300 transform hover:scale-105 border border-pink-100">
+            Get Started ✨
+        </a>
+    </header>
+
+    <section id="about" class="py-24 max-w-5xl mx-auto px-4">
+        <div class="text-center mb-12">
+            <h2 class="text-4xl font-bold text-[#a78bfa] inline-block border-b-4 border-[#FF99CC] pb-2">About Me</h2>
+        </div>
+        
+        <div class="bg-white p-8 md:p-12 rounded-[2rem] shadow-sm border border-pink-50 card-hover">
+            <div class="flex flex-col md:flex-row items-center gap-10">
+                
+                <div class="w-full md:w-1/3">
+                    <div class="relative">
+                        <div class="absolute -top-4 -left-4 w-full h-full bg-[#fdf2f8] rounded-[2rem] -z-10"></div>
+                      <img src="IMG_8031.JPG" 
+                          alt="Thitima" 
+                         class="w-full h-80 object-cover rounded-[2rem] shadow-md border-4 border-white">
+                    </div>
+                </div>
+
+                <div class="w-full md:w-2/3 text-center md:text-left">
+                    <p class="text-xl leading-relaxed text-gray-500 font-medium">
+                        "Hello! I’m <span class="text-[#f472b6] font-bold">Thitima</span> 🌷 I am a student with a love for soft aesthetics and creative coding. 💻✨"
+                    </p>
+                    <p class="text-lg leading-relaxed text-pink-400 mt-4">
+                        My journey is all about learning how to blend technology with beautiful design to create digital experiences that are both functional and visually soothing. ☁️🌿
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="education" class="py-24 bg-[#fdf2f8]">
+        <div class="max-w-4xl mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center text-[#f472b6] mb-12">My Education</h2>
+            
+            <div class="space-y-6">
+                <div class="bg-white p-8 rounded-2xl shadow-sm flex flex-col md:flex-row justify-between items-center card-hover">
+                    <div class="text-center md:text-left">
+                        <h3 class="font-bold text-xl text-pink-600 leading-tight">King Mongkut's University of Technology North Bangkok</h3>
+                        <p class="text-[#f472b6] font-medium">Computer Education</p>
+                    </div>
+                    <span class="mt-4 md:mt-0 px-6 py-2 bg-[#FFFF99] text-[#d97706] rounded-full text-sm font-bold whitespace-nowrap">2025 - Present</span>
+                </div>
+
+                <div class="bg-white p-8 rounded-2xl shadow-sm flex flex-col md:flex-row justify-between items-center card-hover opacity-90">
+                    <div class="text-center md:text-left">
+                        <h3 class="font-bold text-xl text-blue-800">Lop Buri Technical College</h3>
+                        <p class="text-gray-400">Science - Mathematics Program</p>
+                    </div>
+                    <span class="mt-4 md:mt-0 px-6 py-2 bg-[#99CCFF] text-[#3333FF] rounded-full text-sm font-bold whitespace-nowrap">2022 - 2024</span>
+                </div>
+
+                <div class="bg-white p-8 rounded-2xl shadow-sm flex flex-col md:flex-row justify-between items-center card-hover opacity-80">
+                    <div class="text-center md:text-left">
+                        <h3 class="font-bold text-xl text-blue-400">Lop Buri Technical College</h3>
+                        <p class="text-gray-400">Junior High School</p>
+                    </div>
+                    <span class="mt-4 md:mt-0 px-6 py-2 bg-[#99FFFF] text-[#3399CC] rounded-full text-sm font-bold whitespace-nowrap">2019 - 2021</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="interests" class="py-24 max-w-6xl mx-auto px-4">
+    <h2 class="text-4xl font-bold text-center text-[#a78bfa] mb-12">Hobbies & Interests</h2>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+        
+        <div class="bg-[#eef2ff] p-6 rounded-3xl border border-blue-50 shadow-sm">
+            <div class="text-5xl mb-4">📸</div>
+            <h3 class="font-bold text-xl mb-4 text-[#6366f1]">Photography</h3>
+            <div class="swiper mySwiper rounded-2xl">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide"><img src="00flower.jpg" class="w-full aspect-square object-cover rounded-2xl"></div>
+                    <div class="swiper-slide"><img src="01.jpg" class="w-full aspect-square object-cover rounded-2xl"></div>
+                    <div class="swiper-slide"><img src="02.jpg" class="w-full aspect-square object-cover rounded-2xl"></div>
+                </div>
+                <div class="swiper-pagination"></div> </div>
+        </div>
+
+        <div class="bg-[#fff1f2] p-6 rounded-3xl border border-pink-50 shadow-sm">
+            <div class="text-5xl mb-4">🎵</div>
+            <h3 class="font-bold text-xl mb-4 text-[#f43f5e]">Listening to music</h3>
+            <div class="swiper mySwiper rounded-2xl">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide"><img src="03.JPG" class="w-full aspect-square object-cover rounded-2xl"></div>
+                    <div class="swiper-slide"><img src="04.JPG" class="w-full aspect-square object-cover rounded-2xl"></div>
+                    <div class="swiper-slide"><img src="05.JPG" class="w-full aspect-square object-cover rounded-2xl"></div>
+                </div>
+                <div class="swiper-pagination"></div>
+            </div>
+        </div>
+
+        <div class="bg-[#f0fdf4] p-6 rounded-3xl border border-green-50 shadow-sm">
+            <div class="text-5xl mb-4">☕</div>
+            <h3 class="font-bold text-xl mb-4 text-[#10b981]">Home Barista</h3>
+            <div class="swiper mySwiper rounded-2xl">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide"><img src="06.PNG" class="w-full aspect-square object-cover rounded-2xl"></div>
+                    <div class="swiper-slide"><img src="07.PNG" class="w-full aspect-square object-cover rounded-2xl"></div>
+                    <div class="swiper-slide"><img src="08.PNG" class="w-full aspect-square object-cover rounded-2xl"></div>
+                </div>
+                <div class="swiper-pagination"></div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+    <style>
+        .scrollbar-hide::-webkit-scrollbar { display: none; }
+        .scrollbar-hide { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+
+    <section <section id="contact" class="py-24 bg-white">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <h2 class="text-4xl font-bold text-[#f472b6] mb-6">Contact</h2>
+            <p class="text-gray-500 mb-12 text-lg">"Open for new projects and creative sparks! 🪄✨ Got an idea? Let’s chat and bring it to life."</p>
+            
+            <div class="flex flex-col items-center space-y-8">
+                <div class="flex flex-col md:flex-row justify-center gap-6 w-full">
+                    <div class="flex-1 bg-pink-50 p-6 rounded-3xl border border-pink-100 transition hover:shadow-md">
+                        <span class="text-3xl block mb-2">📧</span>
+                        <h4 class="font-bold text-[#f472b6]">Email</h4>
+                        <p class="text-gray-600 mt-1">s6802041510201@email.kmutnb.ac.th</p>
+                    </div>
+
+                    <div class="flex-1 bg-blue-50 p-6 rounded-3xl border border-blue-100 transition hover:shadow-md">
+                        <span class="text-3xl block mb-2">📍</span>
+                        <h4 class="font-bold text-[#60a5fa]">Location</h4>
+                        <p class="text-gray-600 mt-1">KMUTNB, Bangkok, Thailand</p>
+                    </div>
+                </div>
+
+                <div class="flex space-x-4">
+                    <a href="https://github.com/s6802041510201" class="bg-gray-100 hover:bg-[#dbeafe] text-gray-700 font-bold py-3 px-8 rounded-2xl transition duration-300 transform hover:scale-105 shadow-sm">
+                        GitHub
+                    </a>
+                    <a href="https://www.facebook.com/jo.thitima.9" class="bg-gray-100 hover:bg-[#dbeafe] text-gray-700 font-bold py-3 px-8 rounded-2xl transition duration-300 transform hover:scale-105 shadow-sm">
+                        facebook
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="pastel-gradient text-white py-12 text-center">
+        <p class="font-semibold text-lg">website lover 💖</p>
+    </footer>
+<script>
+    var swiper = new Swiper(".mySwiper", {
+        loop: true,
+        pagination: {
+            el: ".swiper-pagination",
+            clickable: true, 
+        },
+        autoplay: {
+            delay: 4000,
+            disableOnInteraction: false,
+        },
+    });
+</script>
+</body>
+</html>
